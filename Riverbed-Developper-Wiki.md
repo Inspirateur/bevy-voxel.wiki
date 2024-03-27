@@ -6,7 +6,7 @@ This means that meshes are built for each chunks on the CPU and sent to the GPU.
 Riverbed uses a Level Of Detail (LOD) technique to render faraway chunks at a lower resolution.
 The technique is very simple for now, skipping 1 every 2, 4, 8, 16 or 32 blocs depending on the chunk distance.
 
-This video provides an excellent overview of the other rendering optimisations we use (or will implement soon):
+This video provides an excellent overview of the other rendering optimisations we use (or will implement soon):  
 [https://www.youtube.com/watch?v=40JzyaOYJeY](https://www.youtube.com/watch?v=40JzyaOYJeY)
 
 ### Data representation
