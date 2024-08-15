@@ -21,7 +21,7 @@ Decoupling meshing and generation is essential to make new terrain display at an
 The whole process to render a new chunk goes something like this:
 - an ordered queue of what needs to be generated based on player position is maintained by the LoadOrders struct (in `/gen/load_orders.rs`)
 - this queue is shared with the generation thread that processes it as fast as possible, generating whole columns
-- the newly generated chunks (and any chunks modified by the player) are marked as "changed" in the bloc storing structure
+- the newly generated chunks (and any chunks modified by the player) are marked as "changed" in the block storing structure
 - the meshing thread fetches the closest "changed" chunks and meshes them with the appropriate LOD
 - another system mark chunks as "changed" when they get closer/farther from the player and need to change LOD  
 *(this is kind of a hack but does the job for now)*
