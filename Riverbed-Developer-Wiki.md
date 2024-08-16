@@ -10,9 +10,10 @@ This video provides an excellent overview of the other rendering optimisations w
 [https://www.youtube.com/watch?v=40JzyaOYJeY](https://www.youtube.com/watch?v=40JzyaOYJeY)
 
 ### Data representation
-The voxel blocs are stored in a Bevy Resource, as a HashMap (actually Dashmap for concurrency) of 32^3 chunks, each chunk stored as a flattened array with [palette compression](https://voxel.wiki/wiki/palette-compression/) (cf: [packed-uints crate](https://crates.io/crates/packed-uints)).
+The voxel blocs are stored in a Bevy Resource, as a HashMap (actually Dashmap for concurrency) of 62^3 sized* chunks, each chunk stored as a flattened array with [palette compression](https://voxel.wiki/wiki/palette-compression/) (cf: [packed-uints crate](https://crates.io/crates/packed-uints)).
 
-The flattened chunk arrays are stored in YXZ order, meaning each column is contiguous in memory, which makes vertical operation such as finding the top bloc or vertical filling faster.
+> *Note: Chunks are of size 62^3 because they are also padded with neighboring blocks for meshing purposes, making them 64^3 in storage.  
+See https://github.com/Inspirateur/binary-greedy-meshing*
 
 ### Game loop
 Riverbed has a regular Bevy game loop with inputs, movement, collisions etc. + 2 separate threads for meshing and generation. 
