@@ -4,13 +4,13 @@ Riverbed is **rasterized**, as opposed to **raytraced** which is common in voxel
 This means that meshes are built for each chunks on the CPU and sent to the GPU. 
 
 Riverbed uses a Level Of Detail (LOD) technique to render faraway chunks at a lower resolution.
-The technique is very simple for now, skipping 1 every 2, 4, 8, 16 or 32 blocs depending on the chunk distance.
+The technique is very simple for now, skipping 1 every 2, 4, 8, 16 or 32 blocks depending on the chunk distance.
 
 This video provides an excellent overview of the other rendering optimisations we use (or will implement soon):  
 [https://www.youtube.com/watch?v=40JzyaOYJeY](https://www.youtube.com/watch?v=40JzyaOYJeY)
 
 ### Data representation
-The voxel blocs are stored in a Bevy Resource, as a HashMap (actually Dashmap for concurrency) of 62^3 sized* chunks, each chunk stored as a flattened array with [palette compression](https://voxel.wiki/wiki/palette-compression/) (cf: [packed-uints crate](https://crates.io/crates/packed-uints)).
+The voxel blocks are stored in a Bevy Resource, as a HashMap (actually Dashmap for concurrency) of 62^3 sized* chunks, each chunk stored as a flattened array with [palette compression](https://voxel.wiki/wiki/palette-compression/) (cf: [packed-uints crate](https://crates.io/crates/packed-uints)).
 
 > *Note: Chunks are of size 62^3 because they are also padded with neighboring blocks for meshing purposes, making them 64^3 in storage.  
 See https://github.com/Inspirateur/binary-greedy-meshing*
