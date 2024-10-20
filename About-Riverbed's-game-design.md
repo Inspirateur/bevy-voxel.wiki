@@ -30,7 +30,7 @@ Something is clearly missing here, it is not enough to offer *possibilities* to 
 In a traditional RPG, players are kept busy with quests. Quests are a clear list of objectives that will reward players with some form of progress, it can be narrative progress in a story line, stronger items, cool looking cosmetics, etc. 
 Players embark on these quests and play for however long they are because they care about the story or they care about having a strong/cool looking character. Quests are "well-defined", they have a clear objective, precise ways of achieving it, a predictable outcome.
 
-> The closest thing Minecraft has to a Quest is defeating the Ender Dragon and the reward is telling everyone you "beat the game". Not that great ¯\\_(ツ)_/¯
+> The closest thing Minecraft has to a Quest is defeating the Ender Dragon and the reward is telling everyone you "beat the game". Not that great ¯\\\_(ツ)\_/¯
 
 There is however another lever that a game can push to make player do stuff. A lever so subtle it can often go unnoticed, but way more powerful in my eyes: incentives. An incentive is never explicit, it does not have a precise way of achieving it, but it does lead to the player taking action, often way more durably than quests.
 
