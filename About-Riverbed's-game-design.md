@@ -36,4 +36,19 @@ There is however another lever that a game can push to make player do stuff. A l
 
 The perfect example of an incentive in Minecraft is <ins>Mob spawning near the player at night</ins>. In any RPG this would just be a way for players to get XP points, but in Minecraft it is an incentive to **build**. The first night this might just be a hole in the ground, but eventually the player wants to store items, smelt ores, have a bed, etc. And a hole in the ground is boring and ugly. This is when creativity emerges. The player builds a house, or a tower, or a walled garden with torches everywhere. And maybe they find a trick to keep the mobs out while easily being able to come and go inside their base. It's hard to predict what it will end up being, or how much time it will take, but all of this started because mobs were annoying the player at night.
 
+Incentives allow for more player creativity than quests, but they do not replace "self-motivation": when a player has built for itself every niceties they could need, the only thing that can get the ball going is setting their own goals. What incentives are good at is giving the players ideas of things to do when they struggle to find them.
+
+I also think it's important that incentives never become too prevalent in player motivations, otherwise when they do run out the game can feel very empty. Incentives need to be light, to not go beyond the "nice to have". They need to be an excuse to start building the cool railways that you wanted to build anyway.
+
+### The last piece of the puzzle
+Parallel to Quests or Incentives, there is another component in keeping the player engaged that is much more obvious but which we need to discuss anyway: **challenge**. No matter what activity the player is engaged with, it's always more enjoyable if it's challenging in some way. Challenge breeds creativity, this is well known in the artistic *milieu*. Constraints are something to reason around, and a source of self-satisfaction when the player succeeds in working with them.
+
+As long as a challenge is (perceived as) fair, as long as it is not *too* constraining, it will be welcomed by the player and give meat to the game.
+
+In this area I find Minecraft somewhat lacking, getting most resources you need is not really challenging in any way, especially food. Leaning too hard on this aspect however would make Minecraft a survival oriented game, which is not necessarily an improvement, but I do think some carefully designed challenges could be added to the game without taking away it's relaxing atmosphere :)
+
+## Back to Riverbed
+Now that I've explained why I think a good successor to Minecraft needs to focus on player creativity and the role incentives/challenges play in keeping the player engaged, it's time to link it all back to the distinguishing features I outlined in the README.
+
+### Building-centered challenges
 [WIP]
