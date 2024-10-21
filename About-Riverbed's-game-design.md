@@ -40,15 +40,12 @@ Incentives allow for more player creativity than quests, but they do not replace
 
 I also think it's important that incentives never become too prevalent in player motivations, otherwise when they do run out the game can feel very empty. Incentives need to be light, to not go beyond the "nice to have". They need to be an excuse to start building the cool railways that you wanted to build anyway.
 
-### The last piece of the puzzle
-Parallel to Quests or Incentives, there is another component in keeping the player engaged that is much more obvious but which we need to discuss anyway: **challenge**. No matter what activity the player is engaged with, it's always more enjoyable if it's challenging in some way. Challenge breeds creativity, this is well known in the artistic *milieu*. Constraints are something to reason around, and a source of self-satisfaction when the player succeeds in working with them.
-
-As long as a challenge is (perceived as) fair, as long as it is not *too* constraining, it will be welcomed by the player and give meat to the game.
-
-In this area I find Minecraft somewhat lacking, getting most resources you need is not really challenging in any way, especially food. Leaning too hard on this aspect however would make Minecraft a survival oriented game, which is not necessarily an improvement, but I do think some carefully designed challenges could be added to the game without taking away it's relaxing atmosphere :)
+Lastly, regardless of what prompted the player to act (quest, incentives) it's important to look at *how* the player might fulfill their objectives. Slaying 50 boars is way less engaging than completing a (BotW/TotK) Zelda Shrine, even though they could keep the player occupied for the same amount of time. Slaying wither skeletons in the nether for a 2.5% chance of dropping a wither head is not fun when you need 3.
 
 ## Back to Riverbed
-Now that I've explained why I think a good successor to Minecraft needs to focus on player creativity and the role incentives/challenges play in keeping the player engaged, it's time to link it all back to the distinguishing features I outlined in the README.
+Now that I've explained why I think a good successor to Minecraft needs to focus on player creativity and the role incentives play in keeping the player engaged, it's time to link it all back to the distinguishing features I outlined in the README.
 
-### Building-centered challenges
+### Rivers
+Flowing rivers (without infinite water creation) is the flagship feature I want to add to Riverbed. The player will be *incentivized* to cultivate plants, which will require a natural body of water. This becomes an incentive for exploration, to find a good spot, and building or terraforming to use the river efficiently for irrigation of crops. None of this is complicated (it's not a farming sim), but it is both a good incentive for all kinds of builds, and a way to grant some value to food. 
+
 [WIP]
