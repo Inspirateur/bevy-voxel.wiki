@@ -16,7 +16,7 @@ Then there are the "self-motivated" players, who come up with their own objectiv
 
 > Now is a good time to mention that these 2 player categories have overlaps and varieties. I know of players who will rush the Ender Dragon just for fun and then continue playing by going about their building ideas. I also know of players who will rush top gear just so that building is more convenient later.
 
-When you ask the "self-motivated" players what they would want to add to Minecraft... well really all and nothing at the same time. They may have lots of nitpicks about particular topics: Redstone, lighting, water (😉), etc. But they would totally continue to play Minecraft as-is, because that's what happens when you come up with your own in-game goals. Some even prefer going back to old versions of the game to enjoy a better creative experience !
+When you ask the "self-motivated" players what they would want to add to Minecraft... well really all and nothing at the same time. They may have lots of nitpicks about particular topics: Redstone, lighting, water (😉), etc. But they would totally continue to play Minecraft as-is, because that's what happens when you come up with your own in-game goals. Some even prefer going back to old versions of the game to enjoy a purer creative experience !
 
 To me *this* is what's special about Minecraft, it's a game in which you can come up with a seemingly infinite amount of ideas of things to build and accomplish, and when you factor in community-made content like mods, plugins, maps, etc. it is no wonder the game has been this popular for this long. There are plenty of good RPG out there, but there's just one Minecraft.
 
@@ -30,7 +30,7 @@ Something is clearly missing here, it is not enough to offer *possibilities* to 
 In a traditional RPG, players are kept busy with quests. Quests are a clear list of objectives that will reward players with some form of progress, it can be narrative progress in a story line, stronger items, cool looking cosmetics, etc. 
 Players embark on these quests and play for however long they are because they care about the story or they care about having a strong/cool looking character. Quests are "well-defined", they have a clear objective, precise ways of achieving it, a predictable outcome.
 
-> The closest thing Minecraft has to a Quest is defeating the Ender Dragon and the reward is telling everyone you "beat the game". Not that great ¯\\\_(ツ)\_/¯
+> The closest thing Minecraft has to a quest is defeating the Ender Dragon and the reward is.. the credits + a neat decorative item i guess ¯\\_(ツ)_/¯
 
 There is however another lever that a game can push to make player do stuff. A lever so subtle it can often go unnoticed, but way more powerful in my eyes: incentives. An incentive is never explicit, it does not have a precise way of achieving it, but it does lead to the player taking action, often way more durably than quests.
 
@@ -43,9 +43,21 @@ I also think it's important that incentives never become too prevalent in player
 Lastly, regardless of what prompted the player to act (quest, incentives) it's important to look at *how* the player might fulfill their objectives. Slaying 50 boars is way less engaging than completing a (BotW/TotK) Zelda Shrine, even though they could keep the player occupied for the same amount of time. Slaying wither skeletons in the nether for a 2.5% chance of dropping a wither head is not fun when you need 3.
 
 ## Back to Riverbed
-Now that I've explained why I think a good successor to Minecraft needs to focus on player creativity and the role incentives play in keeping the player engaged, it's time to link it all back to the distinguishing features I outlined in the README.
+So, how can we make it better in Riverbed ? Here are the design goals:
+- Add more incentives, but be careful not to make them too strong, leave room for creativity
+- Improve the RPG aspect where possible, but don't make it the focus of the game
+- Pay attention to QOL; I didn't talk about it because it is obvious, but there are a LOT of low-hanging QOL improvements that Minecraft didn't pay attention to
+
+Now let's look at the distinguishing features I want to add to Riverbed and see how they meet the design goals.
 
 ### Rivers
-Flowing rivers (without infinite water creation) is the flagship feature I want to add to Riverbed. The player will be *incentivized* to cultivate plants, which will require a natural body of water. This becomes an incentive for exploration, to find a good spot, and building or terraforming to use the river efficiently for irrigation of crops. None of this is complicated (it's not a farming sim), but it is both a good incentive for all kinds of builds, and a way to grant some value to food. 
+Flowing rivers (without infinite water creation) is the flagship feature I want to add to Riverbed. The player will be *incentivized* to cultivate plants, which will require a natural body of water. This will be an incentive for exploration, to find a good spot, and building or terraforming to use the river efficiently for irrigation of crops. None of this is complicated (it's not a farming sim), but it is both a good incentive for all kinds of builds, and a way to grant some value to food by making it somewhat harder to cultivate. 
 
-[WIP]
+### Making biomes matter
+Giving biomes a real impact on plant growth and including plants in (botw/totk) Zelda style cooking recipe, will make Riverbed biomes much more impactful than Minecraft biomes. Acquiring a foothold in multiple biomes will have a real interest for the player because it will unlock cultivation for more plant species which in turn unlocks more cooking (or crafting) recipes. This synergise really well with rivers, the player will need more exploration to find a combination of a biome they want + a river, OR deviate the flow of an existing river, both good gameplay.
+
+### Renewable ores
+This may seem like a bad design decision at first, because it seems like making ores renewable will just reduce player exploration. 
+However, I think the opposite is true. Renewable ores have much more value than regular ores, they are a real asset, the same way a farm would be. 
+
+If the respawn time is not too short, players will want to look for the best ore veins, and once found they will want to manage it by making it more accessible, connecting it to their base with mine carts (which are finally going to be useful!) and adding lights and decorations. This adds another build incentive, and also as the side effect of making long terms settlements a more attractive prospect, especially in multiplayer contexts where ore depletion is a real issue!
