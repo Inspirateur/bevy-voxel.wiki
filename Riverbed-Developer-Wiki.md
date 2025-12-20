@@ -17,7 +17,7 @@ See https://github.com/Inspirateur/binary-greedy-meshing*
 
 ### Game loop
 Riverbed has a regular Bevy game loop with inputs, movement, collisions etc. + 2 separate threads for meshing and generation. 
-Decoupling meshing and generation is essential to make new terrain display at an acceptable speed, which is even more important in big render distances.
+Decoupling meshing and generation is essential to make new terrain display at an acceptable speed, which is even more important with big render distances.
 
 The whole process to render a new chunk goes something like this:
 - an ordered queue of what needs to be generated based on player position is maintained by the LoadOrders struct (in `/gen/load_orders.rs`)
